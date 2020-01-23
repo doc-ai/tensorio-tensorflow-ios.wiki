@@ -14,6 +14,8 @@ tar -czvf TensorIO-TensorFlow-1.13_0.3.1.tar.gz TensorIO-TensorFlow-1.13
 
 Upload that file to the tensorio-build GCS bucket and make the file publicly accessible on GCS.
 
+You should also upload the *tensorflow* lib to the same bucket. There will already be a file named *tensorflow*, which is used in the current version of the framework. Rename that file, versioning it, and update the current build of *tensorflow*. Make that file publicly accessible as well.
+
 ## Update the Podfile
 
 In the *pod* directory that contains this repository, update the *TensorIOTensorFlow.podspec*:
