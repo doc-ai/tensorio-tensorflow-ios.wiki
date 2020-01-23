@@ -1,5 +1,29 @@
-# Submitting to Cocoapods
+# Preparing an Update
 
-Run `pod spec lint` to ensure you have no errors. You must use *spec lint* instead of *lib lint* as the latter lints the pod locally but this pod uses a remote source that contains the actual contents.
+## Prepare the Framework
+
+There is a *source* directory associated with this pod which is not checked into the repo. That directory is the working directory for the following commands.
+
+After generating a new build of TensorFlow, replace *TensorIO-TensorFlow-1.13/Frameworks/tensorflow.framework/tensorflow* with the new version of the library. Make sure it is named *tensorflow* and `chmod +x` it.
+
+Tarzip up the entire *TensorIO-TensorFlow-1.13* folder, versioning the target filename, for example, with:
+
+```
+tar -czvf TensorIO-TensorFlow-1.13_0.3.1.tar.gz TensorIO-TensorFlow-1.13
+```
+
+Upload that file to the tensorio-build GCS bucket and make the file publicly accessible on GCS.
+
+## Update the Podfile
+
+In the *pod* directory that contains this repository, update the *TensorIOTensorFlow.podspec*:
+
+Update `s.version`
+
+Update `s.source` to point at the GCS upload
+
+## Submit to Cocoapods
+
+From the *pod* directory, run `pod spec lint` to ensure you have no errors. You must use *spec lint* instead of *lib lint* as the latter lints the pod locally but this pod uses a remote source that contains the actual contents.
 
 If the spec lints correctly, run `pod trunk push TensorIOTensorFlow.podspec` to push to the cocoapods trunk.
