@@ -9,7 +9,7 @@ After generating a new build of TensorFlow, replace *TensorIO-TensorFlow-1.13/Fr
 Tarzip up the entire *TensorIO-TensorFlow-1.13* folder, versioning the target filename, for example, with:
 
 ```
-tar -czvf TensorIO-TensorFlow-1.13_0.3.1.tar.gz TensorIO-TensorFlow-1.13
+tar -czvf TensorIO-TensorFlow-1.13_5.tar.gz TensorIO-TensorFlow-1.13
 ```
 
 Upload that file to the tensorio-build GCS bucket and make the file publicly accessible on GCS.
