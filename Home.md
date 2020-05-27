@@ -4,9 +4,9 @@
 
 There is a *source* directory associated with this pod which is not checked into the repo. That directory is the working directory for the following commands.
 
-After generating a new build of TensorFlow, replace *TensorIO-TensorFlow-1.13/Frameworks/tensorflow.framework/tensorflow* with the new version of the library. Make sure it is named *tensorflow* and `chmod +x` it.
+After generating a new build of TensorFlow, replace *TensorIO-TensorFlow-1.15/Frameworks/tensorflow.framework/tensorflow* with the new version of the library. Make sure it is named *tensorflow* and `chmod +x` it.
 
-Tarzip up the entire *TensorIO-TensorFlow-1.15* folder, versioning the target filename, for example, with:
+Tarzip the entire *TensorIO-TensorFlow-1.15* folder, versioning the target filename, for example, with:
 
 ```
 tar -czvf TensorIO-TensorFlow-1.15_0.tar.gz TensorIO-TensorFlow-1.15
@@ -14,7 +14,7 @@ tar -czvf TensorIO-TensorFlow-1.15_0.tar.gz TensorIO-TensorFlow-1.15
 
 Upload that file to the tensorio-build GCS bucket and make the file publicly accessible on GCS.
 
-You should also upload the *tensorflow* lib to the same bucket. There will already be a file named *tensorflow*, which is used in the current version of the framework. Rename that file, versioning it, and update the current build of *tensorflow*. Make that file publicly accessible as well.
+You should also upload the *tensorflow* lib to the same bucket. There will already be a file named *tensorflow*, which is used in the current version of the framework. Rename that file, versioning it, and update the current build of *tensorflow*. Make that file is publicly accessible as well.
 
 ## Update the Podfile
 
