@@ -28,6 +28,14 @@ From the *pod* directory, run `pod spec lint` to ensure you have no errors. You 
 
 If the spec lints correctly, run `pod trunk push TensorIOTensorFlow.podspec` to push to the cocoapods trunk.
 
+In some cases it may be necessary for you reset the cocoapods cache or sync with trunk in order to see your update. Some or all of the following may be required:
+
+```
+$ rm -rf "${HOME}/Library/Caches/CocoaPods"
+$ pod cache clean --all
+$ pod repo update
+```
+
 ~
 
 Last Updated 5/26/20
