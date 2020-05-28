@@ -24,9 +24,14 @@ Update `s.source` to point at the GCS upload
 
 ## Submit to Cocoapods
 
-From the *pod* directory, run `pod spec lint` to ensure you have no errors. You must use *spec lint* instead of *lib lint* as the latter lints the pod locally but this pod uses a remote source that contains the actual contents.
+From the *pod* directory, run:
 
-If the spec lints correctly, run `pod trunk push TensorIOTensorFlow.podspec` to push to the cocoapods trunk.
+```
+$ pod spec lint
+$ pod trunk push TensorIOTensorFlow.podspec
+```
+
+You must use *spec lint* instead of *lib lint* as the latter lints the pod locally but this pod uses a remote source that contains the actual contents.
 
 In some cases it may be necessary for you reset the cocoapods cache or sync with trunk in order to see your update. Some or all of the following may be required:
 
