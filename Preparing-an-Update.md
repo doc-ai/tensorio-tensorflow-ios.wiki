@@ -43,4 +43,16 @@ $ pod repo update
 
 ~
 
-Last Updated 5/26/20
+## When TensorIOTensorFlow is in Development
+
+If you are testing a development branch of TensorIOTensorFlow prior to its release you will need to refer to its Podspec directly. For example:
+
+```rb
+target 'ExampleApp' do
+
+  pod 'TensorIOTensorFlow', podspec: 'https://raw.githubusercontent.com/doc-ai/tensorio-tensorflow-ios/r1.15/TensorIOTensorFlow.podspec'
+
+end
+```
+
+Last Updated 6/1/20
