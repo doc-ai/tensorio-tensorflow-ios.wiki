@@ -11,7 +11,7 @@ Since its 1.13 release, TensorIOTensorFlow is versioned so that its major.minor 
 
 Patch updates with a major.minor release will continue to target that version of TensorFlow and usually include changes to the ops that are compiled into the build but may also include patch updates to that release of TensorFlow. 
 
-TensorIOTensorFlow v2.0 will be the last foreseeable major.minor update to this pod, as support for building the full version of TensorFlow for iOS has been completely removed from the TensorFlow repository as of r2.1.
+TensorIOTensorFlow v2.0 will be the last foreseeable major.minor update to this pod, Support for building the full version of TensorFlow for iOS has been completely removed from the TensorFlow repository as of r2.1.
 
 ~
 
