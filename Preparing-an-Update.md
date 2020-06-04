@@ -41,7 +41,7 @@ $ pod cache clean --all
 $ pod repo update
 ```
 
-In extreme cases the Cocoapods CDN may not be updating correctly at all, in which case you can add the following to podfiles for projects that require immediate access to the update. Be sure to remove the line later:
+In extreme cases the Cocoapods CDN may not be updating correctly at all, in which case you can add the following to the top of podfiles for projects that require immediate access to the update. Be sure to remove the line later:
 
 ```rb
 source 'https://github.com/CocoaPods/Specs.git'
