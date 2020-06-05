@@ -5,8 +5,8 @@ Since its 1.13 release, TensorIOTensorFlow is versioned so that its major.minor 
 <table>
 <tr><th>TensorIOTensorFlow</th><th>TensorFlow Build</th><th>Compatible with Models Built in TF</th></tr>
 <tr><td>v1.13</td><td>v1.13</td><td>v1.13 - v1.15</td></tr>
-<tr><td>v1.15</td><td>v1.15</td><td>v1.15 - v2.0</td></tr>
-<tr><td>v2.0</td><td>v2.0</td><td>v2.0 - v2.2</td></tr>
+<tr><td>v1.15</td><td>v1.15</td><td>v1.13 - v2.0</td></tr>
+<tr><td>v2.0</td><td>v2.0</td><td>v1.13 - v2.2</td></tr>
 </table>
 
 Patch updates with a major.minor release will continue to target that version of TensorFlow and usually include changes to the ops that are compiled into the build but may also include patch updates to that release of TensorFlow.
